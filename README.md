@@ -2,8 +2,7 @@
 
 A full-stack real-time chat application with rooms, live online status and typing indicators. Messages are delivered instantly over WebSockets and saved in MongoDB.
 
-**Live demo:** _add your Vercel link here after deploying_
-
+**Live demo:** https://realtime-chat-app-kohl-mu.vercel.app
 ![Pulse Chat screenshot](./screenshot-chat.png)
 
 ## Features
